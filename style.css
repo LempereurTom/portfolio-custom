@@ -36,6 +36,8 @@ html, body { width:100%; height:100%; overflow:hidden; background:#f7f4ee; }
 .sticker {
   position: absolute;
   pointer-events: all;
+  display: block;
+  text-decoration: none;
 }
 
 /* HOVER-POINTS — 8 zones */
